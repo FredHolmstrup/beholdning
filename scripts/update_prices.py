@@ -118,6 +118,7 @@ def resolve(inst, old):
     tried_search = False
     seen = set()
     errors = []
+    best = None
     i = 0
     while True:
         if i >= len(cands):
@@ -143,8 +144,11 @@ def resolve(inst, old):
         if data["currency"] != inst["currency"]:
             errors.append(f"{sym}: valuta {data['currency']} (ønsket {inst['currency']})")
             continue
-        return data, errors
-    return None, errors
+        if len(data["d"]) >= 200:
+            return data, errors
+        if best is None or len(data["d"]) > len(best["d"]):
+            best = data  # kort historik: prøv andre børser og behold den bedste
+    return best, errors
 
 
 def main():

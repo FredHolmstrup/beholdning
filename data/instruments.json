@@ -1,0 +1,11 @@
+[
+  {"isin": "US0846707026", "ticker": "BRK-B",      "currency": "USD"},
+  {"isin": "DK0010266238",                         "currency": "DKK"},
+  {"isin": "DK0010263052",                         "currency": "DKK"},
+  {"isin": "DK0060336014", "ticker": "NSIS-B.CO",  "currency": "DKK"},
+  {"isin": "US5951121038", "ticker": "MU",         "currency": "USD"},
+  {"isin": "IE00BFNM3P36",                         "currency": "EUR"},
+  {"isin": "DK0062498333", "ticker": "NOVO-B.CO",  "currency": "DKK"},
+  {"isin": "IE000MLMNYS0",                         "currency": "EUR"},
+  {"isin": "IE00B5BMR087", "ticker": "SXR8.DE",    "currency": "EUR"}
+]
